@@ -10,8 +10,12 @@ To write a Python program that calculates the **sum of all elements** in a list.
 
 ## 🧾 Program
 
-Add code here
+```
+print(sum(items))
+```
 
 ## Output
+<img width="972" height="191" alt="image" src="https://github.com/user-attachments/assets/24e662e8-435b-4802-8bd1-0afda2a51c47" />
 
 ## Result
+The program executed successfully.
